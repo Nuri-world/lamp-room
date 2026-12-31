@@ -1,0 +1,22 @@
+{
+  "name": "lamp-room",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "gh-pages": "^6.3.0",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "@sparkjsdev/spark": "^2.5.0",
+    "lil-gui": "^0.21.0",
+    "three": "^0.188.0"
+  }
+}
